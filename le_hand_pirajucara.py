@@ -28,6 +28,3 @@ def endereco_para_hand(endereco, caminho_tif = "HAND_pirajucara.tif"):
         "hand_m": round(float(valor_hand), 2)
 	}
 
-resultado = endereco_para_hand(input("digite o endereço: "))
-print(resultado)
-
