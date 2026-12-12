@@ -35,7 +35,7 @@ Clone o repositório, crie o ambiente virtual, instale as dependências e execut
 
 ```bash
 git clone https://github.com/ThomBRABO/risco-enchentes-sp.git
-cd risco-enchentes-sp
+cd risco-enchentes-sp/programa
 python3 -m venv venv
 source venv/bin/activate
 pip install numpy rasterio pyproj geopy
