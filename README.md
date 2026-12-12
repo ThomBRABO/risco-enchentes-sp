@@ -20,12 +20,11 @@ Ferramenta em Python para estimativa probabilística de risco de inundação flu
 ## Estrutura do Projeto
 
 ```text
-risco-enchentes-sp/
+risco-enchentes-sp/projeto
 ├── main.py                  # Ponto de entrada: integra geocodificação e cálculo de risco
 ├── le_hand_pirajucara.py    # Geocodificação, reprojeção UTM e leitura do raster HAND
 ├── gumbel_montecarlo.py     # Calibração de Gumbel e simulação de Monte Carlo
-├── HAND_pirajucara.tif      # Raster HAND da bacia do Pirajuçara (EPSG:31983)
-└── README.md
+└── HAND_pirajucara.tif      # Raster HAND da bacia do Pirajuçara (EPSG:31983)
 
 ---
 
